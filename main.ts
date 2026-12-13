@@ -49,8 +49,8 @@ const PROBE_MIN_FLOW_BUYS = 7;
 
 // ---- exits ----
 const TAKE_PROFIT = 1.45;
-const TRAIL_ARM = 1.2;
-const TRAIL_DROP = 0.92; // sell at 90% of the leg's peak price once armed
+const TRAIL_ARM = 1.2; // arm the trailing stop once a leg is +20%
+const TRAIL_DROP = 0.9; // sell at 90% of the leg's peak price once armed (room to run past noise)
 const STOP_LOSS = 0.82;
 const STALE_SLOTS = 2000;
 const FLIP_WINDOW = 8;
